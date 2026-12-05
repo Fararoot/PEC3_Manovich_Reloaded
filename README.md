@@ -10,9 +10,27 @@ Análisis de dos casos contemporáneos de hibridación de medios desde la perspe
 
 ---
 
-## 1. Duolingo: Video Call with Lily (2024)
+## 1. Duolingo: cuando aprender se convierte en una experiencia híbrida
 
-### Cuando un personaje animado se convierte en interlocutor
+Imaginemos que aprender un idioma fuera como avanzar en un videojuego. Cada ejercicio superado proporciona puntos, completar una lección nos acerca a la siguiente etapa y mantener una racha diaria se convierte en un desafío personal. Entre recompensas, personajes animados y actividades interactivas, estudiar adquiere las características de una experiencia lúdica. Duolingo ejemplifica cómo el software puede transformar una práctica educativa tradicional mediante la integración de diferentes medios.
+
+Duolingo combina ejercicios de lectura, escritura, comprensión auditiva y expresión oral con mecánicas de videojuegos. Los puntos de experiencia (XP), las ligas y las rachas incentivan la participación, mientras que las lecciones breves facilitan la práctica cotidiana (Duolingo, 2022).
+
+Desde la perspectiva de Lev Manovich, esta experiencia constituye un ejemplo de hibridación de medios. En El software toma el mando (2013, cap. 3), el autor distingue entre la simple coexistencia de contenidos multimedia y la integración de técnicas que genera nuevas formas de representación e interacción.
+
+La estrategia de hibridación de Duolingo consiste en incorporar las reglas del videojuego a los métodos pedagógicos. Las actividades educativas se organizan como desafíos progresivos, mientras que las recompensas convierten el aprendizaje en una experiencia de superación continua. No estamos simplemente ante un curso que incluye imágenes, sonidos y ejercicios: la lógica del juego modifica la estructura de las lecciones y nuestra relación con el progreso.
+
+Esta transformación también se manifiesta en su estética. La interfaz combina personajes animados, colores vivos, recorridos visuales e indicadores de progreso. Estos elementos, habituales en los videojuegos, no son únicamente decorativos: orientan la navegación, representan los logros y refuerzan la participación. Así, la estética lúdica se integra en la experiencia educativa.
+
+Otra dimensión de la hibridación es la personalización algorítmica. Mediante Birdbrain, Duolingo utiliza datos sobre el nivel del estudiante y la dificultad de los ejercicios para adaptar las actividades (Duolingo, 2022). Los principios pedagógicos se combinan con el procesamiento de información para generar recorridos de aprendizaje diferenciados.
+
+Un ejemplo especialmente significativo es Video Call with Lily, presentado en septiembre de 2024. Esta funcionalidad permite practicar conversaciones con un personaje animado que responde mediante inteligencia artificial (Duolingo, Inc., 2024). Las convenciones de la videollamada se integran con la animación y la enseñanza, convirtiendo a Lily en un interlocutor dentro de la actividad educativa.
+
+Estas transformaciones se relacionan con la remezclabilidad profunda de Manovich (2013): no se combinan únicamente contenidos, sino procedimientos propios de diferentes medios, como las reglas del videojuego, la adaptación pedagógica y la interacción conversacional. Su integración produce una experiencia que no puede explicarse como la simple suma de sus componentes.
+
+Desde mi punto de vista, esta hibridación puede favorecer la motivación y facilitar una práctica constante, aunque a algunos nos siga costando mantener las rachas. Sin embargo, también plantea interrogantes: ¿hasta qué punto las recompensas ayudan a aprender y cuándo se convierten en un objetivo por sí mismas? ¿Puede una conversación con inteligencia artificial reproducir los matices de un intercambio humano?
+
+En definitiva, Duolingo no se limita a trasladar la enseñanza a una pantalla: transforma sus métodos, su estética y las formas de participación mediante el software.
 
 ### Recurso visual
 
@@ -28,7 +46,7 @@ Análisis de dos casos contemporáneos de hibridación de medios desde la perspe
 
 ---
 
-## 2. Google NotebookLM: Audio Overviews (2024)
+## 2. Google NotebookLM
 
 ### Cuando los documentos empiezan a conversar
 
