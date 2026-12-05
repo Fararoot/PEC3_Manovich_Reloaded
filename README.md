@@ -6,9 +6,12 @@
 
 *Portada original del proyecto. Ilustración de las transformaciones del aprendizaje y la investigación mediante el software.*
 
+---
 **Asignatura:** Cultura Digital
 
 **Autoría:** Fara Vázquez
+
+---
 
 ## Introducción
 
@@ -62,25 +65,55 @@ En definitiva, **Duolingo no se limita a trasladar la enseñanza a una pantalla:
 
 ---
 
+
 ## 2. Google NotebookLM
 
-### Cuando los documentos empiezan a conversar
+### Cuando los documentos se convierten en conocimiento interactivo
 
 ### Recurso visual
 
-[Aquí recurso visual y pie]
+<p align="center">
+  <img src="imagenes/notebooklm.png"
+       alt="Interfaz de NotebookLM con los paneles de fuentes, conversación y creación de contenidos"
+       width="650">
+</p>
+
+*Figura 2. Captura propia de Google NotebookLM. La interfaz integra la organización de fuentes documentales, la interacción conversacional y las herramientas de generación de contenidos. Interfaz © Google; captura realizada para este análisis académico.*
 
 ### Ensayo
 
-[Aquí el ensayo definitivo de NotebookLM]
+Imaginemos que estamos preparando una investigación. Sobre la mesa se acumulan libros, artículos y apuntes que debemos leer, comparar y organizar. Tradicionalmente, este proceso implicaba subrayar, elaborar resúmenes y buscar conexiones entre distintas fuentes. Ahora imaginemos un cuaderno capaz de responder a nuestras preguntas, relacionar documentos y convertir sus contenidos en una conversación sonora. Google NotebookLM muestra cómo el software puede transformar nuestra relación con la lectura y el conocimiento.
+
+NotebookLM es una plataforma de investigación y aprendizaje basada en inteligencia artificial. Permite reunir documentos PDF, páginas web, presentaciones, vídeos de YouTube y archivos de audio. A partir de estas fuentes, el usuario puede formular preguntas, localizar información y generar resúmenes o guías de estudio. Las respuestas incorporan referencias que permiten consultar los materiales originales (Martin, 2024).
+
+Desde la perspectiva de *Lev Manovich*, NotebookLM constituye un ejemplo de **hibridación de medios.** En *El software toma el mando* (2013, cap. 3), el autor diferencia la coexistencia de contenidos multimedia de la integración de técnicas que transforma las posibilidades expresivas y operativas de los medios.
+
+**La estrategia de hibridación de NotebookLM consiste en integrar las operaciones del cuaderno, el archivo documental, el buscador y el asistente conversacional.** Los documentos dejan de ser únicamente materiales que consultamos por separado: podemos interrogarlos mediante lenguaje natural, relacionar sus contenidos y generar nuevas explicaciones. La búsqueda adopta así la forma de un diálogo, transformando nuestra manera de explorar la información.
+
+Esta integración también se manifiesta en su estética híbrida. La interfaz articula espacios dedicados a las fuentes documentales, la conversación y la generación de contenidos. La organización del cuaderno digital convive con las convenciones visuales de un chat y las herramientas de producción multimedia. No se trata únicamente de reunir ventanas, sino de representar distintas actividades de investigación dentro de una experiencia conectada.
+
+Un ejemplo significativo es *Audio Overviews*, presentado en septiembre de 2024. Esta funcionalidad transforma fuentes documentales en conversaciones entre dos presentadores virtuales, utilizando un formato semejante al pódcast (Wang, 2024). Posteriormente se incorporaron opciones de personalización y, en diciembre, un modo interactivo experimental que permite intervenir oralmente durante la conversación (Spielman y King, 2024; Johnson, 2024).
+
+Estas transformaciones conectan con la **remezclabilidad profunda** de *Manovich* (2013). El software no se limita a convertir texto en sonido: integra procedimientos de organización documental, búsqueda, síntesis y narración radiofónica. El resultado constituye una nueva forma de explorar las fuentes, distinta de leer un documento o escuchar una grabación convencional.
+
+También podemos relacionarlo con el paso **«de los documentos a la ejecución»**. Las fuentes permanecen almacenadas, pero el software genera respuestas variables según nuestras preguntas. Aunque un audio generado puede reproducirse como una grabación fija, el proceso de creación es dinámico y el modo interactivo permite modificar el desarrollo de la conversación.
+
+Desde mi punto de vista, esta hibridación puede facilitar la comprensión de materiales complejos. Sin embargo, delegar en un algoritmo la selección y organización de las ideas plantea riesgos: una explicación convincente puede simplificar argumentos u omitir matices. Por ello, considero imprescindible contrastar sus respuestas con las fuentes originales.
+
+En definitiva, **NotebookLM no solo digitaliza los documentos: transforma los procedimientos, la estética y las formas de investigar y construir conocimiento.**
 
 ### Recurso audiovisual
 
-[Aquí recurso audiovisual y pie]
+🎧 **Audio Overviews: cuando los documentos se convierten en conversaciones**
+
+[▶ Escuchar una demostración oficial de Audio Overviews](https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/)
+
+*Fuente: Wang, B. (2024). Google. Publicación de presentación de Audio Overviews que incluye un ejemplo de audio generado mediante inteligencia artificial.*
 
 **Recurso complementario:**
 
-[Aquí recurso complementario si procede]
+[Conocer el modo interactivo de Audio Overviews (2024)](https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-new-features-december-2024/)
+
 
 ---
 
