@@ -12,7 +12,7 @@
 
 ## Introducción
 
-Análisis de dos casos contemporáneos de hibridación de medios desde la perspectiva de Lev Manovich y su obra *El software toma el mando* (2013).
+Análisis de dos casos contemporáneos de hibridación de medios desde la perspectiva de *Lev Manovich* y su obra *El software toma el mando* (2013).
 
 ---
 
@@ -22,7 +22,9 @@ Análisis de dos casos contemporáneos de hibridación de medios desde la perspe
 
 ### Recurso visual
 
-![Pantalla principal de Duolingo con elementos de progreso, gamificación y aprendizaje](imagenes/duolingo.png)
+<p align="center">
+  <img src="imagenes/duolingo.png" alt="Interfaz de Duolingo con elementos de gamificación y progreso" width="350">
+</p>
 
 *Figura 1. Captura propia de la aplicación Duolingo, donde se observan elementos de gamificación, progreso y organización del aprendizaje. Interfaz de Duolingo. Captura realizada por la autora para fines académicos. © Duolingo, Inc.*
 
@@ -33,9 +35,9 @@ Imaginemos que aprender un idioma fuera como avanzar en un videojuego. Cada ejer
 
 Duolingo combina ejercicios de lectura, escritura, comprensión auditiva y expresión oral con mecánicas de videojuegos. Los puntos de experiencia (XP), las ligas y las rachas incentivan la participación, mientras que las lecciones breves facilitan la práctica cotidiana (Duolingo, 2022).
 
-Desde la perspectiva de Lev Manovich, esta experiencia constituye un ejemplo de hibridación de medios. En El software toma el mando (2013, cap. 3), el autor distingue entre la simple coexistencia de contenidos multimedia y la integración de técnicas que genera nuevas formas de representación e interacción.
+Desde la perspectiva de Lev Manovich, esta experiencia constituye un ejemplo de **hibridación de medios**. En *El software toma el mando (2013)*, el autor distingue entre la simple coexistencia de contenidos multimedia y la integración de técnicas que genera nuevas formas de representación e interacción.
 
-La estrategia de hibridación de Duolingo consiste en incorporar las reglas del videojuego a los métodos pedagógicos. Las actividades educativas se organizan como desafíos progresivos, mientras que las recompensas convierten el aprendizaje en una experiencia de superación continua. No estamos simplemente ante un curso que incluye imágenes, sonidos y ejercicios: la lógica del juego modifica la estructura de las lecciones y nuestra relación con el progreso.
+**La estrategia de hibridación de Duolingo consiste en incorporar las reglas del videojuego a los métodos pedagógicos.** Las actividades educativas se organizan como desafíos progresivos, mientras que las recompensas convierten el aprendizaje en una experiencia de superación continua. No estamos simplemente ante un curso que incluye imágenes, sonidos y ejercicios: la lógica del juego modifica la estructura de las lecciones y nuestra relación con el progreso.
 
 Esta transformación también se manifiesta en su estética. La interfaz combina personajes animados, colores vivos, recorridos visuales e indicadores de progreso. Estos elementos, habituales en los videojuegos, no son únicamente decorativos: orientan la navegación, representan los logros y refuerzan la participación. Así, la estética lúdica se integra en la experiencia educativa.
 
@@ -43,16 +45,20 @@ Otra dimensión de la hibridación es la personalización algorítmica. Mediante
 
 Un ejemplo especialmente significativo es Video Call with Lily, presentado en septiembre de 2024. Esta funcionalidad permite practicar conversaciones con un personaje animado que responde mediante inteligencia artificial (Duolingo, Inc., 2024). Las convenciones de la videollamada se integran con la animación y la enseñanza, convirtiendo a Lily en un interlocutor dentro de la actividad educativa.
 
-Estas transformaciones se relacionan con la remezclabilidad profunda de Manovich (2013): no se combinan únicamente contenidos, sino procedimientos propios de diferentes medios, como las reglas del videojuego, la adaptación pedagógica y la interacción conversacional. Su integración produce una experiencia que no puede explicarse como la simple suma de sus componentes.
+Estas transformaciones se relacionan con la **remezclabilidad profunda** de Manovich (2013): no se combinan únicamente contenidos, sino procedimientos propios de diferentes medios, como las reglas del videojuego, la adaptación pedagógica y la interacción conversacional. Su integración produce una experiencia que no puede explicarse como la simple suma de sus componentes.
 
 Desde mi punto de vista, esta hibridación puede favorecer la motivación y facilitar una práctica constante, aunque a algunos nos siga costando mantener las rachas. Sin embargo, también plantea interrogantes: ¿hasta qué punto las recompensas ayudan a aprender y cuándo se convierten en un objetivo por sí mismas? ¿Puede una conversación con inteligencia artificial reproducir los matices de un intercambio humano?
 
-En definitiva, Duolingo no se limita a trasladar la enseñanza a una pantalla: transforma sus métodos, su estética y las formas de participación mediante el software.
+En definitiva, **Duolingo no se limita a trasladar la enseñanza a una pantalla: transforma sus métodos, su estética y las formas de participación mediante el software.**
 
 
 ### Recurso audiovisual
 
-[Aquí captura y pie de imagen]
+🎬 **Duocon 2024: Video Call with Lily**
+
+[▶ Ver demostración de Duolingo en YouTube](https://youtu.be/IdOO5G1vEYw)
+
+*Fuente: Duolingo, Duocon 2024. Presentación de las funcionalidades de inteligencia artificial de la plataforma, incluida Video Call with Lily.*
 
 ---
 
@@ -88,17 +94,10 @@ En definitiva, Duolingo no se limita a trasladar la enseñanza a una pantalla: t
 
 © [2026] [Fara Vázquez]
 
-Los textos originales de este repositorio se
-publican bajo la licencia
-[Creative Commons Atribución-CompartirIgual
-4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+Los textos originales de este repositorio se publican bajo la licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
 
-Se permite compartir y adaptar el contenido,
-incluido para fines comerciales, siempre que se
-reconozca su autoría y las adaptaciones se
-distribuyan bajo la misma licencia o una compatible.
+Se permite compartir y adaptar el contenido, incluido para fines comerciales, siempre que se
+reconozca su autoría y las adaptaciones se distribuyan bajo la misma licencia o una compatible.
 
-Las imágenes, logotipos, capturas y otros recursos
-de terceros mantienen sus respectivos derechos
-y no están incluidos en esta licencia salvo
-indicación expresa.
+Las imágenes, logotipos, capturas y otros recursos de terceros mantienen sus respectivos derechos
+y no están incluidos en esta licencia salvo indicación expresa.
