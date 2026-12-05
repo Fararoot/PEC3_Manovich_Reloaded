@@ -1,7 +1,13 @@
 
+
 # PEC3 · Manovich Reloaded
 
-**Asignatura:** Cultura Digital  
+![Portada de Manovich Reloaded: la hibridación de medios en Duolingo y NotebookLM](imagenes/portada.png)
+
+*Portada original del proyecto. Ilustración de las transformaciones del aprendizaje y la investigación mediante el software.*
+
+**Asignatura:** Cultura Digital
+
 **Autoría:** Fara Vázquez
 
 ## Introducción
@@ -10,7 +16,18 @@ Análisis de dos casos contemporáneos de hibridación de medios desde la perspe
 
 ---
 
-## 1. Duolingo: cuando aprender se convierte en una experiencia híbrida
+## 1. Duolingo
+
+### Cuando aprender se convierte en una experiencia híbrida
+
+### Recurso visual
+
+![Pantalla principal de Duolingo con elementos de progreso, gamificación y aprendizaje](imagenes/duolingo.png)
+
+*Figura 1. Captura propia de la aplicación Duolingo, donde se observan elementos de gamificación, progreso y organización del aprendizaje. Interfaz de Duolingo. Captura realizada por la autora para fines académicos. © Duolingo, Inc.*
+
+
+### Ensayo
 
 Imaginemos que aprender un idioma fuera como avanzar en un videojuego. Cada ejercicio superado proporciona puntos, completar una lección nos acerca a la siguiente etapa y mantener una racha diaria se convierte en un desafío personal. Entre recompensas, personajes animados y actividades interactivas, estudiar adquiere las características de una experiencia lúdica. Duolingo ejemplifica cómo el software puede transformar una práctica educativa tradicional mediante la integración de diferentes medios.
 
@@ -32,13 +49,6 @@ Desde mi punto de vista, esta hibridación puede favorecer la motivación y faci
 
 En definitiva, Duolingo no se limita a trasladar la enseñanza a una pantalla: transforma sus métodos, su estética y las formas de participación mediante el software.
 
-### Recurso visual
-
-[Aquí recurso visual y pie]
-
-### Ensayo
-
-[Aquí el ensayo definitivo de Duolingo]
 
 ### Recurso audiovisual
 
