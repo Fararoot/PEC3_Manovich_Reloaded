@@ -119,7 +119,19 @@ En definitiva, **NotebookLM no solo digitaliza los documentos: transforma los pr
 
 ## Referencias bibliográficas
 
-[Aquí la bibliografía de ambos ensayos]
+Duolingo. (2022). *Duolingo's biggest technology innovations*. https://blog.duolingo.com/duolingo-technology-innovations/
+
+Duolingo, Inc. (2024, 24 de septiembre). *Duolingo introduces AI-powered innovations at Duocon 2024*. https://investors.duolingo.com/news-releases/news-release-details/duolingo-introduces-ai-powered-innovations-duocon-2024
+
+Johnson, S. (2024, 13 de diciembre). *NotebookLM gets a new look, audio interactivity and a premium version*. Google. https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-new-features-december-2024/
+
+Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
+
+Martin, R. (2024, 26 de septiembre). *NotebookLM adds audio and YouTube support, plus easier sharing of Audio Overviews*. Google. https://blog.google/innovation-and-ai/products/notebooklm-audio-video-sources/
+
+Spielman, J., y King, O. (2024, 17 de octubre). *New in NotebookLM: Customizing your Audio Overviews and introducing NotebookLM Business*. Google. https://blog.google/innovation-and-ai/products/notebooklm-update-october-2024/
+
+Wang, B. (2024, 11 de septiembre). *NotebookLM now lets you listen to a conversation about your sources*. Google. https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/
 
 ---
 
