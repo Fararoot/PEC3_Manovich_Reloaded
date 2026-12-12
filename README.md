@@ -41,13 +41,13 @@ A través de ambos casos exploraremos sus **estrategias de hibridación, la reme
 *Figura 2. Captura propia de la aplicación Duolingo, donde se observan elementos de gamificación, progreso y organización del aprendizaje. Interfaz de Duolingo. Captura realizada por la autora para fines académicos. © Duolingo, Inc.*
 
 
-### Ensayo
+### Análisis de la hibridación
 
 Imaginemos que aprender un idioma fuera como avanzar en un videojuego. Cada ejercicio superado proporciona puntos, completar una lección nos acerca a la siguiente etapa y mantener una racha diaria se convierte en un desafío personal. Entre recompensas, personajes animados y actividades interactivas, estudiar adquiere las características de una experiencia lúdica. Duolingo ejemplifica cómo el software puede transformar una práctica educativa tradicional mediante la integración de diferentes medios.
 
 Duolingo combina ejercicios de lectura, escritura, comprensión auditiva y expresión oral con mecánicas de videojuegos. Los puntos de experiencia (XP), las ligas y las rachas incentivan la participación, mientras que las lecciones breves facilitan la práctica cotidiana (Duolingo, 2022).
 
-Desde la perspectiva de Lev Manovich, esta experiencia constituye un ejemplo de **hibridación de medios**. En *El software toma el mando (2013)*, el autor distingue entre la simple coexistencia de contenidos multimedia y la integración de técnicas que genera nuevas formas de representación e interacción.
+Desde la perspectiva de Lev Manovich, esta experiencia constituye un ejemplo de **hibridación de medios**. En *El software toma el mando* (2013), el autor distingue entre la simple coexistencia de contenidos multimedia y la integración de técnicas que genera nuevas formas de representación e interacción.
 
 **La estrategia de hibridación de Duolingo consiste en incorporar las reglas del videojuego a los métodos pedagógicos.** Las actividades educativas se organizan como desafíos progresivos, mientras que las recompensas convierten el aprendizaje en una experiencia de superación continua. No estamos simplemente ante un curso que incluye imágenes, sonidos y ejercicios: la lógica del juego modifica la estructura de las lecciones y nuestra relación con el progreso.
 
@@ -75,7 +75,7 @@ En definitiva, **Duolingo no se limita a trasladar la enseñanza a una pantalla:
 ---
 
 
-## 2. Google NotebookLM
+# 2. Google NotebookLM
 
 ### Cuando los documentos se convierten en conocimiento interactivo
 
@@ -88,21 +88,21 @@ En definitiva, **Duolingo no se limita a trasladar la enseñanza a una pantalla:
 
 *Figura 3. Captura propia de Google NotebookLM. La interfaz integra la organización de fuentes documentales, la interacción conversacional y las herramientas de generación de contenidos. Interfaz © Google; captura realizada para este análisis académico.*
 
-### Ensayo
+### Análisis de la hibridación
 
 Imaginemos que estamos preparando una investigación. Sobre la mesa se acumulan libros, artículos y apuntes que debemos leer, comparar y organizar. Tradicionalmente, este proceso implicaba subrayar, elaborar resúmenes y buscar conexiones entre distintas fuentes. Ahora imaginemos un cuaderno capaz de responder a nuestras preguntas, relacionar documentos y convertir sus contenidos en una conversación sonora. Google NotebookLM muestra cómo el software puede transformar nuestra relación con la lectura y el conocimiento.
 
 NotebookLM es una plataforma de investigación y aprendizaje basada en inteligencia artificial. Permite reunir documentos PDF, páginas web, presentaciones, vídeos de YouTube y archivos de audio. A partir de estas fuentes, el usuario puede formular preguntas, localizar información y generar resúmenes o guías de estudio. Las respuestas incorporan referencias que permiten consultar los materiales originales (Martin, 2024).
 
-Desde la perspectiva de *Lev Manovich*, NotebookLM constituye un ejemplo de **hibridación de medios.** En *El software toma el mando* (2013, cap. 3), el autor diferencia la coexistencia de contenidos multimedia de la integración de técnicas que transforma las posibilidades expresivas y operativas de los medios.
+Desde la perspectiva de *Lev Manovich*, NotebookLM constituye un ejemplo de **hibridación de medios.** En *El software toma el mando* (2013), el autor diferencia la coexistencia de contenidos multimedia de la integración de técnicas que transforma las posibilidades expresivas y operativas de los medios.
 
 **La estrategia de hibridación de NotebookLM consiste en integrar las operaciones del cuaderno, el archivo documental, el buscador y el asistente conversacional.** Los documentos dejan de ser únicamente materiales que consultamos por separado: podemos interrogarlos mediante lenguaje natural, relacionar sus contenidos y generar nuevas explicaciones. La búsqueda adopta así la forma de un diálogo, transformando nuestra manera de explorar la información.
 
 Esta integración también se manifiesta en su estética híbrida. La interfaz articula espacios dedicados a las fuentes documentales, la conversación y la generación de contenidos. La organización del cuaderno digital convive con las convenciones visuales de un chat y las herramientas de producción multimedia. No se trata únicamente de reunir ventanas, sino de representar distintas actividades de investigación dentro de una experiencia conectada.
 
-Un ejemplo significativo es *Audio Overviews*, presentado en septiembre de 2024. Esta funcionalidad transforma fuentes documentales en conversaciones entre dos presentadores virtuales, utilizando un formato semejante al pódcast (Wang, 2024). Posteriormente se incorporaron opciones de personalización y, en diciembre, un modo interactivo experimental que permite intervenir oralmente durante la conversación (Spielman y King, 2024; Johnson, 2024).
+Un ejemplo significativo es *Audio Overviews*, presentado en septiembre de 2024. Esta funcionalidad transforma fuentes documentales en conversaciones entre dos presentadores virtuales, utilizando un formato semejante al pódcast (Wang, 2024). Posteriormente se incorporaron opciones de personalización y, en diciembre, un modo interactivo experimental que permite intervenir oralmente durante la conversación (Spielman & King, 2024; Johnson, 2024).
 
-Estas transformaciones conectan con la **remezclabilidad profunda** de *Manovich* (2013). El software no se limita a convertir texto en sonido: integra procedimientos de organización documental, búsqueda, síntesis y narración radiofónica. El resultado constituye una nueva forma de explorar las fuentes, distinta de leer un documento o escuchar una grabación convencional.
+Estas transformaciones conectan con la **remezclabilidad profunda** de Manovich (2013). El software no se limita a convertir texto en sonido: integra procedimientos de organización documental, búsqueda, síntesis y narración radiofónica. El resultado constituye una nueva forma de explorar las fuentes, distinta de leer un documento o escuchar una grabación convencional.
 
 También podemos relacionarlo con el paso **«de los documentos a la ejecución»**. Las fuentes permanecen almacenadas, pero el software genera respuestas variables según nuestras preguntas. Aunque un audio generado puede reproducirse como una grabación fija, el proceso de creación es dinámico y el modo interactivo permite modificar el desarrollo de la conversación.
 
@@ -137,14 +137,16 @@ Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
 
 Martin, R. (2024, 26 de septiembre). *NotebookLM adds audio and YouTube support, plus easier sharing of Audio Overviews*. Google. https://blog.google/innovation-and-ai/products/notebooklm-audio-video-sources/
 
-Spielman, J., y King, O. (2024, 17 de octubre). *New in NotebookLM: Customizing your Audio Overviews and introducing NotebookLM Business*. Google. https://blog.google/innovation-and-ai/products/notebooklm-update-october-2024/
+Spielman, J., & King, O. (2024, 17 de octubre). *New in NotebookLM: Customizing your Audio Overviews and introducing NotebookLM Business*. Google. https://blog.google/innovation-and-ai/products/notebooklm-update-october-2024/
 
 Wang, B. (2024, 11 de septiembre). *NotebookLM now lets you listen to a conversation about your sources*. Google. https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/
 
 ---
 ## Uso de inteligencia artificial
 
-Para la elaboración de la imagen de cabecera de este repositorio se ha utilizado **ChatGPT (OpenAI, 2026)**, mediante una herramienta de generación de imágenes con inteligencia artificial.
+Durante el desarrollo de esta PEC se ha utilizado ChatGPT (OpenAI, 2026) como herramienta de apoyo para la estructuración del contenido en Markdown.
+
+También se ha empleado como herramienta de generación de imágenes mediante IA para crear la ilustración de cabecera, diseñada específicamente para representar visualmente los conceptos de hibridación y los dos casos seleccionados: Duolingo y Google NotebookLM.
 
 La imagen se ha creado específicamente para representar de forma visual los conceptos de hibridación de medios y los dos casos de estudio: Duolingo y Google NotebookLM.
 
@@ -155,7 +157,7 @@ La interpretación de los conceptos teóricos, la selección de los casos y las 
 ---
 ## Licencia
 
-© [2026] [Fara Vázquez]
+© 2026 Fara Vázquez
 
 Los textos originales de este repositorio se publican bajo la licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
 
