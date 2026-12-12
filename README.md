@@ -1,35 +1,44 @@
 
 
-# PEC3 · Manovich Reloaded
 
 ![Portada de Manovich Reloaded: la hibridación de medios en Duolingo y NotebookLM](imagenes/portada.png)
 
-*Portada original del proyecto. Ilustración de las transformaciones del aprendizaje y la investigación mediante el software.*
+*Figura 1. «Manovich Reloaded: hibridación de medios en la cultura digital». Imagen de cabecera generada mediante inteligencia artificial con ChatGPT (OpenAI, 2026), a partir de indicaciones relacionadas con los conceptos y los casos analizados en esta PEC.*
 
 ---
-**Asignatura:** Cultura Digital
-
-**Autoría:** Fara Vázquez
-
+>
+> **Autoría:** Fara Vázquez  
+> **Asignatura:** Cultura Digital  
+> **Casos analizados:** Duolingo y NotebookLM 
 ---
+
+# Hibridación de medios en la cultura digital
 
 ## Introducción
 
-Análisis de dos casos contemporáneos de hibridación de medios desde la perspectiva de *Lev Manovich* y su obra *El software toma el mando* (2013).
+Vivimos rodeados de aplicaciones digitales que utilizamos para aprender, comunicarnos, trabajar o buscar información. Muchas de estas herramientas realizan actividades que antes desarrollábamos mediante medios separados, pero su funcionamiento va más allá de trasladar esas prácticas a una pantalla. El software permite combinar técnicas, lenguajes y formas de interacción, transformando nuestra relación con los medios.
+
+En *El software toma el mando* (2013), Lev Manovich analiza este fenómeno mediante el concepto de **hibridación de medios**, que explica cómo la integración de diferentes técnicas y propiedades puede dar lugar a nuevas experiencias culturales y expresivas. Esta perspectiva nos invita a distinguir entre la simple combinación de contenidos multimedia y una transformación más profunda de su funcionamiento.
+
+En este trabajo analizaremos dos plataformas que ejemplifican estos procesos desde ámbitos diferentes:
+
+- **Duolingo**, que integra métodos pedagógicos, mecánicas de videojuegos, animación e inteligencia artificial para transformar la experiencia de aprendizaje.
+- **Google NotebookLM**, que combina la organización documental, la búsqueda de información y la interacción conversacional para modificar las formas de investigar y construir conocimiento.
+
+A través de ambos casos exploraremos sus **estrategias de hibridación, la remezclabilidad profunda y las estéticas híbridas** que generan, sin olvidar una reflexión crítica sobre las posibilidades y los desafíos que plantean estas transformaciones en la cultura digital.
 
 ---
 
-## 1. Duolingo
+# 1. Duolingo
 
 ### Cuando aprender se convierte en una experiencia híbrida
 
-### Recurso visual
 
 <p align="center">
   <img src="imagenes/duolingo.png" alt="Interfaz de Duolingo con elementos de gamificación y progreso" width="350">
 </p>
 
-*Figura 1. Captura propia de la aplicación Duolingo, donde se observan elementos de gamificación, progreso y organización del aprendizaje. Interfaz de Duolingo. Captura realizada por la autora para fines académicos. © Duolingo, Inc.*
+*Figura 2. Captura propia de la aplicación Duolingo, donde se observan elementos de gamificación, progreso y organización del aprendizaje. Interfaz de Duolingo. Captura realizada por la autora para fines académicos. © Duolingo, Inc.*
 
 
 ### Ensayo
@@ -70,7 +79,6 @@ En definitiva, **Duolingo no se limita a trasladar la enseñanza a una pantalla:
 
 ### Cuando los documentos se convierten en conocimiento interactivo
 
-### Recurso visual
 
 <p align="center">
   <img src="imagenes/notebooklm.png"
@@ -78,7 +86,7 @@ En definitiva, **Duolingo no se limita a trasladar la enseñanza a una pantalla:
        width="650">
 </p>
 
-*Figura 2. Captura propia de Google NotebookLM. La interfaz integra la organización de fuentes documentales, la interacción conversacional y las herramientas de generación de contenidos. Interfaz © Google; captura realizada para este análisis académico.*
+*Figura 3. Captura propia de Google NotebookLM. La interfaz integra la organización de fuentes documentales, la interacción conversacional y las herramientas de generación de contenidos. Interfaz © Google; captura realizada para este análisis académico.*
 
 ### Ensayo
 
@@ -134,7 +142,17 @@ Spielman, J., y King, O. (2024, 17 de octubre). *New in NotebookLM: Customizing 
 Wang, B. (2024, 11 de septiembre). *NotebookLM now lets you listen to a conversation about your sources*. Google. https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews/
 
 ---
+## Uso de inteligencia artificial
 
+Para la elaboración de la imagen de cabecera de este repositorio se ha utilizado **ChatGPT (OpenAI, 2026)**, mediante una herramienta de generación de imágenes con inteligencia artificial.
+
+La imagen se ha creado específicamente para representar de forma visual los conceptos de hibridación de medios y los dos casos de estudio: Duolingo y Google NotebookLM.
+
+Su finalidad es exclusivamente ilustrativa y de presentación del trabajo. No constituye una captura real de las aplicaciones ni una evidencia de su funcionamiento.
+
+La interpretación de los conceptos teóricos, la selección de los casos y las reflexiones académicas corresponden al desarrollo del trabajo.
+
+---
 ## Licencia
 
 © [2026] [Fara Vázquez]
